@@ -1,4 +1,3 @@
-## Writing a code
 In kotlin directory create package and name it for somthing like "org.test"
 
 In test package create object Main. Type main, and IDEA will suggest you create main function, accept it. Code will looks like this:
