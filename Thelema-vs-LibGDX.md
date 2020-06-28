@@ -1,0 +1,15 @@
+Main goal of Thelema creation was to fix some LibGDX's limitations and add many features.
+
+Thelema continues to support the LibGDX's idea of creating interfaces in the core module for the modules-backends, but it is also developing it to a greater extent. So now, there is more interfaces for different classes.
+
+What was changed?
+
+- LibGDX can support only short-type indices for meshes. In Thelema you can choose any index type supported by OpenGL, including integer.
+- Refusal to use reflections in Telem. Reflections are not supported in some languages like C ++ and tools like TeaVM, so it’s best not to get used to them.
+- Native code in core module was replaced with kotlin/java implementations.
+- Thelema no longer has global objects such as Gdx.graphics or Gdx.gl20. They have been replaced by other global objects: APP, GL, FS and etc.
+
+Changes that have done, but not comitted to repository yet:
+- GWT was replaced with [TeaVM](https://github.com/konsoletyper/teavm).
+- Bullet Physics was replaced with [ODE4J](https://github.com/tzaeschke/ode4j).
+- Added support for loading glTF and PBR-rendering. This feature was exists for LibGDX but only as [separate code](https://github.com/mgsx-dev/gdx-gltf)
