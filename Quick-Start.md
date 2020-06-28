@@ -15,8 +15,6 @@ Choose Kotlin/JVM as framework
 
 Write project name, for example "thelema-test-project"
 
-In kotlin directory create package and name it for somthing like "org.test"
-
 <a name="gradle"/>
 
 #### Setup Gradle
@@ -43,6 +41,8 @@ You can see [build.gradle example](https://github.com/zeganstyl/thelema-test-pro
 <a name="code"/>
 
 #### Writing a code
+
+In kotlin directory create package and name it for somthing like "org.test"
 
 In test package create object Main. Type main, and IDEA will suggest you create main function, accept it. Code will looks like this:
 ```kotlin
