@@ -11,7 +11,7 @@ What was changed?
 - Creation of byte buffers and images has been moved to the interfaces for implementation on the module-backend side.
 - Frame buffers and textures are now more flexible objects, their formats specified by integers rather than enums.
 
-Changes that have done, but not comitted to repository yet:
+Changes that have been made, but not comitted to repository yet:
 - GWT was replaced with [TeaVM](https://github.com/konsoletyper/teavm).
 - Bullet Physics was replaced with [ODE4J](https://github.com/tzaeschke/ode4j).
 - Added support for loading glTF and PBR-rendering. This feature was exists for LibGDX but only as [separate code](https://github.com/mgsx-dev/gdx-gltf)
