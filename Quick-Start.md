@@ -38,6 +38,8 @@ dependencies {
 }
 ```
 
+You can see [build.gradle example](https://github.com/zeganstyl/thelema-test-project/blob/master/build.gradle)
+
 <a name="code"/>
 
 #### Writing a code
@@ -160,5 +162,7 @@ After all, we must start our render loop:
 ```kotlin
 app.startLoop()
 ```
+
+See [full code](https://github.com/zeganstyl/thelema-test-project/blob/master/src/main/kotlin/org/test/Main.kt)
 
 As you can see, creating meshes and shaders manually is a tedious task and the code is cumbersome. There are modules for Thelema that allow generating shaders by kotlin code and loading meshes from files created in graphic editors. But sources of these modules will appear after reaching a certain level of fundraising. You can support the project on [Patreon](https://www.patreon.com/thelema_engine)
