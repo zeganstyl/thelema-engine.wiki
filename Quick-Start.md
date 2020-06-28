@@ -1,4 +1,46 @@
+#### Table of Contents  
+[Setup IntelliJ IDEA](#idea)  
+[Setup Gradle](#gradle)  
+[Writing a code](#code)
+
+<a name="idea"/>
+
+#### Setup IntelliJ IDEA
+
+Create new project in IDEA: File > New > Project
+
+Choose Gradle
+
+Choose Kotlin/JVM as framework
+
+Write project name, for example "thelema-test-project"
+
 In kotlin directory create package and name it for somthing like "org.test"
+
+<a name="gradle"/>
+
+#### Setup Gradle
+
+Add jcenter to repositories:
+
+```groovy
+repositories {
+    jcenter()
+}
+```
+
+To create application for desktop platform, add thelema-lwjgl3 to dependecies:
+
+```groovy
+dependencies {
+    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8"
+    implementation "org.ksdfv.thelema:thelema-lwjgl3:0.1.0"
+}
+```
+
+<a name="code"/>
+
+#### Writing a code
 
 In test package create object Main. Type main, and IDEA will suggest you create main function, accept it. Code will looks like this:
 ```kotlin
