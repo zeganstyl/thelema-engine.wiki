@@ -42,9 +42,9 @@ You can see [build.gradle example](https://github.com/zeganstyl/thelema-test-pro
 
 #### Writing a code
 
-In kotlin directory create package and name it for somthing like "org.test"
+In kotlin directory ($project_dir/src/main/kotlin) create package and name it for somthing like "org.test"
 
-In test package create object Main. Type main, and IDEA will suggest you create main function, accept it. Code will looks like this:
+In this package create object Main. Type main, and IDEA will suggest you create main function, accept it. Code will looks like this:
 ```kotlin
 package com.test
 
@@ -125,6 +125,8 @@ shader["tex"] = 0
 val texture = Texture2D(FS.internal("thelema-logo.png"))
 ```
 
+You can take [this image](https://github.com/zeganstyl/thelema-test-project/blob/master/src/main/resources/thelema-logo.png) and put it to resources directory ($project_dir/src/main/resources)
+
 Also we defined uniform matrix "projViewModelTrans" in shader. It is our camera projection matrix, so we must use camera object:
 ```kotlin
 ActiveCamera.api = Camera().apply {
@@ -151,6 +153,7 @@ GL.render {
     GL.glClear(GL_COLOR_BUFFER_BIT or GL_DEPTH_BUFFER_BIT)
 
     shader.bind()
+    texture.bind(0)
     shader["projViewModelTrans"] = ActiveCamera.viewProjectionMatrix
     mesh.render(shader)
 }
