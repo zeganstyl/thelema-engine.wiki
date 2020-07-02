@@ -13,6 +13,7 @@ What was changed?
 - In many places, enums replaced with integers for flexibility.
 - For now, 3d-animations are more flexible. There is interface for animation tracks, so you can create track for animation single float value or 3d-vector. Animation bones are now contained in object named Armature (named like in Blender).
 - File interfaces have methods for loading asynchronously (for web-applications or in separate threads).
+- Main 3d model format in Thelema is glTF.
 
 Changes that have been made, but not comitted to repository yet:
 - GWT was replaced with [TeaVM](https://github.com/konsoletyper/teavm). Check [demo](https://www.youtube.com/watch?v=zwzgfWRGM14)
