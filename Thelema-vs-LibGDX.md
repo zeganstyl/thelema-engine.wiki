@@ -10,6 +10,7 @@ What was changed?
 - Thelema no longer has global objects such as Gdx.graphics or Gdx.gl20. They have been replaced by other global objects: APP, GL, FS and etc.
 - Creation of byte buffers and images has been moved to the interfaces for implementation on the module-backend side.
 - Frame buffers and textures are now more flexible objects, their formats specified by integers rather than enums.
+- In many places, enums replaced with integers for flexibility.
 - For now, 3d-animations are more flexible. There is interface for animation tracks, so you can create track for animation single float value or 3d-vector. Animation bones are now contained in object named Armature (named like in Blender).
 - File interfaces have methods for loading asynchronously (for web-applications or in separate threads).
 
