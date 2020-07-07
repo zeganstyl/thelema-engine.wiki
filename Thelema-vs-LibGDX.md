@@ -15,6 +15,7 @@ What was changed?
 - File interfaces have methods for loading asynchronously (for web-applications or in separate threads).
 - Main 3d model format in Thelema is glTF.
 - Thelema uses standart collections, maps and their interfaces. LibGDX uses custom collections and maps, and they are have got problem with nested iterators.
+- LibGDX uses degress. Thelema uses radians as default angle unit, so internal converting to radians is not used.
 
 Changes that have been made, but not comitted to repository yet:
 - GWT was replaced with [TeaVM](https://github.com/konsoletyper/teavm). Check [demo](https://www.youtube.com/watch?v=zwzgfWRGM14)
