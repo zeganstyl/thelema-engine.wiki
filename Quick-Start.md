@@ -67,6 +67,11 @@ First, we create a mesh object that may be rendered, then create vertex and inde
 ```kotlin
 val mesh = Mesh()
 
+val vertexInputs = VertexInputs(
+    VertexInput(size = 3, name = "aPosition", type = GL_FLOAT, normalized = true),
+    VertexInput(size = 2, name = "aUV", type = GL_FLOAT, normalized = true)
+)
+
 mesh.vertices = IVertexBuffer.build(
     DATA.bytes(4 * 5 * 4).apply {
         floatView().apply {
@@ -76,9 +81,7 @@ mesh.vertices = IVertexBuffer.build(
             put(-1f, 0f, 1f,   0f, 1f)
             put(-1f, 0f, -1f,   0f, 0f)
         }
-    },
-    VertexAttributes(VertexAttribute.Position, VertexAttribute.UV[0])
-)
+    }, vertexInputs)
 
 mesh.indices = IIndexBufferObject.build(
     DATA.bytes(6 * 2).apply {
@@ -88,9 +91,7 @@ mesh.indices = IIndexBufferObject.build(
                 3, 1, 2
             )
         }
-    },
-    GL_UNSIGNED_SHORT
-)
+    }, type = GL_UNSIGNED_SHORT)
 ```
 
 Our mesh is ready, but we must create shader, so our device will know how to render mesh. So we write shader:
@@ -98,17 +99,17 @@ Our mesh is ready, but we must create shader, so our device will know how to ren
 ```kotlin
 @Language("GLSL")
 val shader = Shader(
-    vertCode = """
-attribute vec3 a_position;
-attribute vec2 a_texCoord0;
+        vertCode = """
+attribute vec3 aPosition;
+attribute vec2 aUV;
 varying vec2 vUV;
 uniform mat4 projViewModelTrans;
 
 void main() {
-    vUV = a_texCoord0;
-    gl_Position = projViewModelTrans * vec4(a_position, 1.0);
+    vUV = aUV;
+    gl_Position = projViewModelTrans * vec4(aPosition, 1.0);
 }""",
-    fragCode = """
+        fragCode = """
 varying vec2 vUV;
 uniform sampler2D tex;
 
@@ -129,15 +130,15 @@ You can take [this image](https://github.com/zeganstyl/thelema-test-project/blob
 
 Also we defined uniform matrix "projViewModelTrans" in shader. It is our camera projection matrix, so we must use camera object:
 ```kotlin
-ActiveCamera.api = Camera().apply {
-    lookAt(Vec3(0f, 2f, 2f), IVec3.Zero)
-    near = 0.1f
+ActiveCamera.api = Camera(
+    from = Vec3(0f, 2f, 2f),
+    to = Vec3(0f, 0f, 0f),
+    near = 0.1f,
     far = 100f
-    update()
-}
+)
 ```
 
-Camera will look from (0, 3, -3) to (0, 0, 0). `ActiveCamera` is singleton object, that may be accessed anywhere.
+Camera will look from (0, 2, -2) to (0, 0, 0). `ActiveCamera` is singleton object, that may be accessed anywhere.
 
 Also enable depth test, set background color to gray and enable alpha blending, in cause our texture have transparency:
 ```kotlin
