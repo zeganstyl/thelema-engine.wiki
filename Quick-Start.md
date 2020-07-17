@@ -1,7 +1,7 @@
 #### Table of Contents  
-[Setup IntelliJ IDEA](#idea)  
-[Setup Gradle](#gradle)  
-[Writing a code](#code)
+1. [Setup IntelliJ IDEA](#idea)  
+2. [Setup Gradle](#gradle)  
+3. [Writing a code](#code)
 
 <a name="idea"/>
 
