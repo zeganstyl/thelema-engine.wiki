@@ -41,8 +41,23 @@ dependencies {
 
 #### Writing a code
 
+In kotlin directory `src/main/kotlin` create package and name it for somthing like "com.example"
+
+In this package create object Main. Type main, and IDEA will suggest you create main function, accept it. Code will looks like this:
+```kotlin
+package com.example
+
+object Main {
+    @JvmStatic
+    fun main(args: Array<String>) {
+        
+    }
+}
+```
+
 We will create a basic application using built-in tools,
 but we will still create the shader manually.
+Write in main function:
 
 ```kotlin
 @Language("GLSL")
