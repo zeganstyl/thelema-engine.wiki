@@ -273,3 +273,5 @@ will be placed in the same directory, which we can open in the browser
 to see the result.
 
 See [build.gradle](https://github.com/zeganstyl/teavm-project-example/blob/master/build.gradle)
+
+![screenshot](https://github.com/zeganstyl/teavm-project-example/blob/master/screen.png)
