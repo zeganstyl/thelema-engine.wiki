@@ -277,10 +277,7 @@ configurations.runtimeClasspath.collect {
 ```
 
 Now we can run teavmCompile task via IntelliJ in Gradle panel on the right
-in the Tasks -> Other. Or call the command:
-```
-./gradlew teavmCompile
-```
+in the Tasks -> Other.
 
 As a result, TeaVM should generate several files including classes.js.
 These files should be located in `build/teavm`. `index.html`
