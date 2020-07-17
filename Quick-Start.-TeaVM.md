@@ -55,6 +55,11 @@ object Main {
 }
 ```
 
+To initialize engine, write:
+```kotlin
+val app = TeaVMApp()
+```
+
 We will create a basic application using built-in tools,
 but we will still create the shader manually.
 Write in main function:
@@ -133,6 +138,11 @@ correspondingly update the camera matrix (the camera updated separately from the
 We transfer necessary data to the shader, in particular the camera matrix.
 
 And finally, render our mesh with shader.
+
+Start render loop:
+```kotlin
+app.startLoop()
+```
 
 Camera controls:
 - rotate by holding down the Middle mouse button
