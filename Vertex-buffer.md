@@ -11,6 +11,8 @@ If user changes buffer bytes, `loadBufferToGpu()` must be executed to apply this
 
 If user wants unbind buffer, then `GL.arrayBuffer = 0` must be executed.
 
+In most cases, vertex buffer used only in mesh.
+
 #### Instancing
 
 This buffer may be used as instancing buffer.
