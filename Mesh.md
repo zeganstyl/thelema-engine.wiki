@@ -9,3 +9,5 @@ material is not used directly by the mesh, but it is useful to link material to 
 so they can know how to render this mesh. Materials also provides shaders.
 
 See [mesh cube test](https://github.com/zeganstyl/thelema-engine/blob/master/thelema-core-tests/src/main/kotlin/org/ksdfv/thelema/test/mesh/MeshCubeTest.kt) to learn how to create meshes.
+
+See [instancing test](https://github.com/zeganstyl/thelema-engine/blob/master/thelema-core-tests/src/main/kotlin/org/ksdfv/thelema/test/mesh/InstancingTest.kt) to learn how to create instanced meshes.
