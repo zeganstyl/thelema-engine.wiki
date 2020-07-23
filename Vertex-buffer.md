@@ -4,6 +4,26 @@ VBO implements interface [IVertexBuffer](https://github.com/zeganstyl/thelema-en
 
 Creation of this object requires byte buffer through IByteData and vertex attributes through IVertexInputs.
 
+Simple creation of this object:
+```kotlin
+val vertexInputs = VertexInputs(
+    VertexInput(3, "aPosition", GL_FLOAT, true),
+    VertexInput(2, "aUV", GL_FLOAT, true)
+)
+
+val vertexBytes = DATA.bytes(20 * 4).apply {
+    floatView().apply {
+        //   x, y, z,       u, v
+        put(-1f, -1f, 0f,   0f, 0f)
+        put(1f, -1f, 0f,   1f, 0f)
+        put(1f, 1f, 0f,   1f, 1f)
+        put(-1f, 1f, 0f,   0f, 1f)
+    }
+}
+
+val vbo = VertexBufferObject(vertexInputs, vertexBytes)
+```
+
 Initialization of this buffer may be delayed if `initGpuObjects` is false, so OpenGL calls will not be executed.
 If buffer constucted with initGpuObjects = false, user must execute medthod `initGpuObjects()` before this buffer can be rendered.
 
@@ -19,3 +39,5 @@ This buffer may be used as instancing buffer.
 You can read about instancing on [learnopengl.com](https://learnopengl.com/Advanced-OpenGL/Instancing).
 Every vertex of this buffer will contain instance data, and vertex attributes will describe data of each instance.
 User must set `instancesToRender`, to define how many instances must be rendered with this buffer.
+
+Instancing buffer will only work in conjunction with a regular vertex buffer. So user must set them to mesh.
