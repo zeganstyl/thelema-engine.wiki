@@ -19,6 +19,6 @@ What was changed?
 
 Changes that have been made, but not comitted to repository yet:
 - GWT was replaced with [TeaVM](https://github.com/konsoletyper/teavm). [TeaVM vs GWT comparision](https://www.mirkosertic.de/blog/2014/12/gwt-vs-dragome-vs-teavm-for-game-programming). Check [live tests](https://zeganstyl.github.io/thelema-teavm-tests/)
-- Bullet Physics was replaced with [ODE4J](https://github.com/tzaeschke/ode4j).
+- Bullet Physics was replaced with [ode4j](https://github.com/tzaeschke/ode4j).
 - Added support for loading glTF and PBR-rendering. This feature was exists for LibGDX but only in [separate project](https://github.com/mgsx-dev/gdx-gltf)
 - There is no default shader, like in LibGDX. It was replaced with GLSL nodes.
