@@ -9,11 +9,10 @@
 - [Input devices](https://github.com/zeganstyl/thelema-engine/wiki/Input-devices)
 - [JSON](https://github.com/zeganstyl/thelema-engine/wiki/JSON)
 - [OpenGL](https://github.com/zeganstyl/thelema-engine/wiki/OpenGL)
-- [Physics](https://github.com/zeganstyl/thelema-engine/wiki/Physics)
-- [Actions](https://github.com/zeganstyl/thelema-engine/wiki/Actions)
 - [Frame buffers](https://github.com/zeganstyl/thelema-engine/wiki/Frame-buffers)
 
-- [3D graphics]
+- 3D graphics
+  - [Transform nodes](https://github.com/zeganstyl/thelema-engine/wiki/Transform-nodes)
   - [glTF models](https://github.com/zeganstyl/thelema-engine/wiki/glTF-models)
 
 - [Mesh](https://github.com/zeganstyl/thelema-engine/wiki/Mesh)
@@ -23,4 +22,13 @@
   - [Postprocessing shaders](https://github.com/zeganstyl/thelema-engine/wiki/Postprocessing-shaders)
   - [Shader nodes](https://github.com/zeganstyl/thelema-engine/wiki/Shader-nodes)
 
+- Math
+  - [Vectors](https://github.com/zeganstyl/thelema-engine/wiki/Vectors)
+
+- [Physics](https://github.com/zeganstyl/thelema-engine/wiki/Physics)
+- [Actions](https://github.com/zeganstyl/thelema-engine/wiki/Actions)
+- [Printing to console](https://github.com/zeganstyl/thelema-engine/wiki/Printing-to-console)
+- [Tests](https://github.com/zeganstyl/thelema-engine/wiki/Tests)
+
+- [Thelema engine architecture](https://github.com/zeganstyl/thelema-engine/wiki/Thelema-engine-architecture)
 - [Thelema vs LibGDX](https://github.com/zeganstyl/thelema-engine/wiki/Thelema-vs-LibGDX)
