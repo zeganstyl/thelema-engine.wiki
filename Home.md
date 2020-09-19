@@ -4,6 +4,9 @@ Welcome to the thelema-engine wiki!
   - [LWJGL3](https://github.com/zeganstyl/thelema-engine/wiki/Quick-Start)
   - [TeaVM](https://github.com/zeganstyl/thelema-engine/wiki/Quick-Start.-TeaVM)
 
+- [Thelema engine architecture](https://github.com/zeganstyl/thelema-engine/wiki/Thelema-engine-architecture)
+- [Thelema vs LibGDX](https://github.com/zeganstyl/thelema-engine/wiki/Thelema-vs-LibGDX)
+
 - [Platforms](https://github.com/zeganstyl/thelema-engine/wiki/Platforms)
 - [Application](https://github.com/zeganstyl/thelema-engine/wiki/Application)
 - [Data buffers](https://github.com/zeganstyl/thelema-engine/wiki/Data-buffers)
@@ -31,6 +34,3 @@ Welcome to the thelema-engine wiki!
 - [Actions](https://github.com/zeganstyl/thelema-engine/wiki/Actions)
 - [Printing to console](https://github.com/zeganstyl/thelema-engine/wiki/Printing-to-console)
 - [Tests](https://github.com/zeganstyl/thelema-engine/wiki/Tests)
-
-- [Thelema engine architecture](https://github.com/zeganstyl/thelema-engine/wiki/Thelema-engine-architecture)
-- [Thelema vs LibGDX](https://github.com/zeganstyl/thelema-engine/wiki/Thelema-vs-LibGDX)
