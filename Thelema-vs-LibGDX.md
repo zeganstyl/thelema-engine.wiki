@@ -16,7 +16,7 @@ What was changed?
 - Main 3d model format in Thelema is [glTF 2.0](https://github.com/KhronosGroup/glTF/tree/master/specification/2.0).
 - Thelema uses standart collections, maps and their interfaces. LibGDX uses custom collections and maps, and they are have got problem with nested iterators.
 - LibGDX uses degress. Thelema uses radians as default angle unit, so internal converting to radians is not used.
-- LibGDX uses JOrbis for decoding Ogg Vorbis in LWJGL module. In Thelema JOrbis was replaced with STB Vorbis, which is provided by LWJGL. Note, STB Vorbis requires loading whole stream, as mentioned [here](https://javadoc.lwjgl.org/org/lwjgl/stb/STBVorbis.html#stb_vorbis_open_memory(java.nio.ByteBuffer,java.nio.IntBuffer,org.lwjgl.stb.STBVorbisAlloc)), so now, music loading entirly to memory.
+- LibGDX uses JOrbis for decoding Ogg Vorbis in LWJGL module. In Thelema JOrbis was replaced with J-Ogg.
 
 Changes that have been made, but not comitted to repository yet:
 - GWT was replaced with [TeaVM](https://github.com/konsoletyper/teavm). [TeaVM vs GWT comparision](https://www.mirkosertic.de/blog/2014/12/gwt-vs-dragome-vs-teavm-for-game-programming). Check [live tests](https://zeganstyl.github.io/thelema-teavm-tests/)
